@@ -251,7 +251,7 @@ Daniel G. Heslep, & **PS Berge**. (2021). MAPPING DISCORD’S DARKSIDE: DISTRIBU
 ### External Grants
 
 `2027-2032`
-**Lead Investigator**: "The STITCH Network: Shaping Technology and Inquiry through Transdisciplinary Critical Humanities." John R. Evans Leaders Fund (JELF) Award. Canada Foundation for Innovation. $507,916 (CAD).
+**Lead Investigator**: "The STITCH Network: Shaping Technology and Inquiry through Transdisciplinary Critical Humanities." John R. Evans Leaders Fund (JELF) Award. Canada Foundation for Innovation (CFI). $507,916 (CAD).
 
 `2025-2027`
 **Principal Investigator**: "Playing Against the Unlivable: An Exploration of Trans Game Art" SSHRC Insight Development Grant. $61,097 (CAD).
@@ -339,7 +339,7 @@ critical study of community-driven platforms." Kule Dialogue Grant. $2,500 (CAD)
 
 ### Full Media Portfolio
 
-A portfolio of my design work, including published games, software, and ongoing media projects is available on my website at [psberge.com/portfolio](https://psberge.com/portfolio).
+A portfolio of my design work, including published games, software, and ongoing media projects is available on my website at [persephone.blue/portfolio](https://persephone.blue/portfolio).
 
 ### Games
 
