@@ -121,25 +121,25 @@ __A.A. Integrated Studies, Cascadia Community College__
 <div class="item" id="pubs" markdown="1"> 
 
 <span id="printPageButton">`2025`</span>
-**PB Berge** and Madison Schmalzer. 2025. "'I Took a Deep Breath and Came Out as GC': Gender Critical Storytelling, Radicalization, and Discursive Practice on Ovarit and Mumsnet." *Bulletin of Applied Transgender Studies 4* (1-3). [https://doi.org/10.57814/wjd7-w023](https://doi.org/10.57814/wjd7-w023)<span id="printPageButton" style="color:rgb(255, 30, 199)">[\[Open Access Online\]](https://doi.org/10.57814/wjd7-w023)</span>
+**PB Berge** and Madison Schmalzer (2025). "'I Took a Deep Breath and Came Out as GC': Gender Critical Storytelling, Radicalization, and Discursive Practice on Ovarit and Mumsnet." *Bulletin of Applied Transgender Studies 4* (1-3). [https://doi.org/10.57814/wjd7-w023](https://doi.org/10.57814/wjd7-w023)<span id="printPageButton" style="color:rgb(255, 30, 199)">[\[Open Access Online\]](https://doi.org/10.57814/wjd7-w023)</span>
 
 <span id="printPageButton">`2025`</span>
-**PB Berge** and Madison Schmalzer. “Un-Moving Play and the End of *Time*: Code Injections and the Trans Abrogation of Media Objects.” The *Journal of Cinema and Media Studies 64*, no. 5 (2025): 343–66. [https://doi.org/10.3998/jcms.18261332.0064.515](https://quod.lib.umich.edu/cgi/t/text/idx/j/jcms/18261332.0064.515/--un-moving-play-and-the-end-of-time-code-injections?rgn=main;view=fulltext).
+**PB Berge** and Madison Schmalzer (2025). “Un-Moving Play and the End of *Time*: Code Injections and the Trans Abrogation of Media Objects.” The *Journal of Cinema and Media Studies 64*, no. 5: 343–66. [https://doi.org/10.3998/jcms.18261332.0064.515](https://quod.lib.umich.edu/cgi/t/text/idx/j/jcms/18261332.0064.515/--un-moving-play-and-the-end-of-time-code-injections?rgn=main;view=fulltext).
 
 <span id="printPageButton">`2025`</span>
-**PB Berge**, and Percival Hornak\*. “Liches, Lampreys, and the Moon: An Incantation for Trans Life & Lyrical Play.” *Analog Game Studies XII*, Special Issue: Queer Analog Game Studies (2025). [https://analoggamestudies.org/2025/07/liches-lampreys-and-the-moon-an-incantation-for-trans-life-lyrical-play/](https://analoggamestudies.org/2025/07/liches-lampreys-and-the-moon-an-incantation-for-trans-life-lyrical-play/) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[Open Access Online\]](https://analoggamestudies.org/2025/07/liches-lampreys-and-the-moon-an-incantation-for-trans-life-lyrical-play/)</span>
+**PB Berge**, and Percival Hornak* (2025). “Liches, Lampreys, and the Moon: An Incantation for Trans Life & Lyrical Play.” *Analog Game Studies XII*, Special Issue: Queer Analog Game Studies. [https://analoggamestudies.org/2025/07/liches-lampreys-and-the-moon-an-incantation-for-trans-life-lyrical-play/](https://analoggamestudies.org/2025/07/liches-lampreys-and-the-moon-an-incantation-for-trans-life-lyrical-play/) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[Open Access Online\]](https://analoggamestudies.org/2025/07/liches-lampreys-and-the-moon-an-incantation-for-trans-life-lyrical-play/)</span>
 
 <span id="printPageButton">`2024`</span>
-David Kocik, **PS Berge**, Camille Butera, Celeste Oon, & Michael Senters. (2024). "Imagine a Place": Power and Intimacy in Fandoms on Discord. In Maria Alberto, Effie Sapuridis, and Leslie  Willard (Eds.) *Transformative Works and Cultures* 42 "Fandoms and Platforms." [https://journal.transformativeworks.org/index.php/twc/article/view/2497](https://journal.transformativeworks.org/index.php/twc/article/view/2497) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[Open Access Online\]](https://journal.transformativeworks.org/index.php/twc/article/view/2497)</span>
+David Kocik, **PS Berge**, Camille Butera, Celeste Oon, & Michael Senters (2024). "Imagine a Place": Power and Intimacy in Fandoms on Discord. In Maria Alberto, Effie Sapuridis, and Leslie  Willard (Eds.) *Transformative Works and Cultures* 42 "Fandoms and Platforms." [https://journal.transformativeworks.org/index.php/twc/article/view/2497](https://journal.transformativeworks.org/index.php/twc/article/view/2497) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[Open Access Online\]](https://journal.transformativeworks.org/index.php/twc/article/view/2497)</span>
 
 <span id="printPageButton">`2023`</span>
-**PS Berge**. (2023). The Table and the Tomb: Positioning Trans Power and Play Amid Fantasy Realism in *Dungeons & Dragons*. *Games & Culture 0*(0). [https://doi.org/10.1177/15554120231204145](https://doi.org/10.1177/15554120231204145) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[PDF\]](https://psberge.com/table-and-tomb/)</span>
+**PS Berge** (2023). The Table and the Tomb: Positioning Trans Power and Play Amid Fantasy Realism in *Dungeons & Dragons*. *Games & Culture 0*(0). [https://doi.org/10.1177/15554120231204145](https://doi.org/10.1177/15554120231204145) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[PDF\]](https://psberge.com/table-and-tomb/)</span>
 
 <span id="printPageButton">`2023`</span>
-**PS Berge**. (2023). #AnswerUsYoutube: Predatory Influencers and Cross-Platform Insulation. *Feminist Media Studies*, *0*(0), 1–21. [https://doi.org/10.1080/14680777.2023.2231655](https://doi.org/10.1080/14680777.2023.2231655) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[PDF\]](https://psberge.com/wp-content/uploads/2023/07/AnswerUsYoutube.pdf)</span>
+**PS Berge** (2023). #AnswerUsYoutube: Predatory Influencers and Cross-Platform Insulation. *Feminist Media Studies*, *0*(0), 1–21. [https://doi.org/10.1080/14680777.2023.2231655](https://doi.org/10.1080/14680777.2023.2231655) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[PDF\]](https://psberge.com/wp-content/uploads/2023/07/AnswerUsYoutube.pdf)</span>
 
 <span id="printPageButton">`2023`</span>
-Rebecca K. Britt & **PS Berge**.  (2023). “Megathreads and ‘waifu wars’: A structural content analysis of r/persona5 as a community of practice,” *Participations Journal of Audience and Reception Studies 19*(2). 
+Rebecca K. Britt & **PS Berge**  (2023). “Megathreads and ‘waifu wars’: A structural content analysis of r/persona5 as a community of practice,” *Participations Journal of Audience and Reception Studies 19*(2). 
 [https://www.participations.org/19-02-07-britt.pdf](https://www.participations.org/19-02-07-britt.pdf) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[PDF\]](https://psberge.com/wp-content/uploads/2023/05/Megathreads-Waifu-Wars.pdf)</span>
 
 <span id="printPageButton">`2021`</span>
@@ -156,7 +156,11 @@ Rebecca K. Britt & **PS Berge**.  (2023). “Megathreads and ‘waifu wars’: A
 
 ### Book Chapters
 <div class="item" id="pubs" markdown="1">
-Maria Alberto, **PB Berge**, Brandon Blackburn, Adrianna Burton, & Hibby Thach. “You Strange and Violent Queers”: A Collaborative Disaster-Queer Autoethnography of Playing *Thirsty Sword Lesbians*. (Forthcoming 2026). In S. Hedge (Ed.) *Playing Outside the Mainstream: Essays on Indie Tabletop Roleplaying Games*. McFarland Publishing. (In press).
+<span id="printPageButton">`2026`</span>
+Maria Alberto\*, **PB Berge\***, Brandon Blackburn, Adrianna Burton, & Hibby Thach (2026). “You Strange and Violent Queers”: A Collaborative Disaster-Queer Autoethnography of Playing *Thirsty Sword Lesbians*. In S. Hedge (Ed.) *Playing Outside the Mainstream: Essays on Indie Tabletop Roleplaying Games*. McFarland Publishing. <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[PDF\]](https://psberge.com/wp-content/uploads/2023/05/Mapping-Discords-Darkside.pdf)</span>
+  
+- Authors contributed equally to this research.
+
 </div>
 <div class="printOnly"><br></div>
 ### Conference Proceedings - Articles
@@ -164,29 +168,29 @@ Maria Alberto, **PB Berge**, Brandon Blackburn, Adrianna Burton, & Hibby Thach. 
 <div class="item" id="pubs" markdown="1">
 
 <span id="printPageButton">`2026`</span>
-Adeline K. Piercy\* & **PB Berge**. "Min-Maxxing Relaxing: Playtime and Privilege in the Post-Pandemic." *Proceedings of the Digital Games Research Association, 2026*. <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[Open Access\]](https://dl.digra.org/index.php/dl/article/view/2856/2840)</span>
+Adeline K. Piercy\* & **PB Berge** (2026). "Min-Maxxing Relaxing: Playtime and Privilege in the Post-Pandemic." *Proceedings of the Digital Games Research Association 2026*. <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[Open Access\]](https://dl.digra.org/index.php/dl/article/view/2856/2840)</span>
 
 <span id="printPageButton">`2025`</span>
-**PB Berge**. (2025). Anti-Games, Fantasy Consoles, and the Rise of Speculative Game Development on Itch.io. In *International Conference on the Foundations of Digital Games (FDG ’25), April 15–18, 2025, Graz, Austria*. ACM, New York,
+**PB Berge** (2025). Anti-Games, Fantasy Consoles, and the Rise of Speculative Game Development on Itch.io. In *International Conference on the Foundations of Digital Games (FDG ’25), April 15–18, 2025, Graz, Austria*. ACM, New York,
 NY, USA, 11 pages. [https://doi.org/10.1145/3723498.3723739](https://dl.acm.org/doi/10.1145/3723498.3723739) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[Open Access\]](https://dl.acm.org/doi/10.1145/3723498.3723739)</span>
 - <span id="printPageButton" style="font-family: Noto Emoji, sans-serif; color: #000000">🏆 </span>Best Paper Award Winner
 
 <span id="printPageButton">`2022`</span>
-**PS Berge**, Daniel Cox, Jack Murray, & Anastasia Salter. (2022). Adventures in TwineSpace: An Augmented Reality Story Format for Twine. In M. Vosmeer & L. Holloway-Attaway (Eds.), *Interactive Storytelling* (pp. 499–512). Springer International Publishing. Presented at the International Conference on Interactive Digital Storytelling 2022, Santa Cruz, California.
+**PS Berge**, Daniel Cox, Jack Murray, & Anastasia Salter (2022). Adventures in TwineSpace: An Augmented Reality Story Format for Twine. In M. Vosmeer & L. Holloway-Attaway (Eds.), *Interactive Storytelling* (pp. 499–512). Springer International Publishing. Presented at the International Conference on Interactive Digital Storytelling 2022, Santa Cruz, California.
 [https://doi.org/10.1007/978-3-031-22298-6_32](https://doi.org/10.1007/978-3-031-22298-6_32) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[PDF\]](https://psberge.com/wp-content/uploads/2023/05/Adventures-in-TwineSpace.pdf)</span>
 
 - <span id="printPageButton" style="font-family: Noto Emoji, sans-serif; color: #000000">🏆 </span>Nominee for Best Student Paper Award.
 
 <span id="printPageButton">`2022`</span>
-**PS Berge**. (2022). 'LET ALL PARTAKE IN THE SUFFERING': *MÖRK BORG* as a Visual-Material Toolkit for Fan Remix. In *Proceedings of the 2022 DiGRA International Conference: Bringing Worlds Together*, 1–19. Presented at the Digital Games Research Association 2022 Conference. Guadalajara, Mexico. [http://www.digra.org/wp-content/uploads/digital-library/DiGRA_2022_paper_2231.pdf](http://www.digra.org/wp-content/uploads/digital-library/DiGRA_2022_paper_2231.pdf) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[PDF\]](https://psberge.com/wp-content/uploads/2023/05/Let-All-Partake-In-The-Suffering.pdf)</span>
+**PS Berge** (2022). 'LET ALL PARTAKE IN THE SUFFERING': *MÖRK BORG* as a Visual-Material Toolkit for Fan Remix. In *Proceedings of the 2022 DiGRA International Conference: Bringing Worlds Together*, 1–19. Presented at the Digital Games Research Association 2022 Conference. Guadalajara, Mexico. [http://www.digra.org/wp-content/uploads/digital-library/DiGRA_2022_paper_2231.pdf](http://www.digra.org/wp-content/uploads/digital-library/DiGRA_2022_paper_2231.pdf) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[PDF\]](https://psberge.com/wp-content/uploads/2023/05/Let-All-Partake-In-The-Suffering.pdf)</span>
 
 <span id="printPageButton">`2021`</span>
-**PS Berge**. (2021). Monster Power. Rebel Heart. Gay Sword. Queer Structures and Narrative Possibility in PbtA Tabletop Roleplaying Games. In A. Mitchell & M. Vosmeer (Eds.), *Interactive Storytelling* (pp. 179–192). Springer International Publishing. [https://doi.org/10.1007/978-3-030-92300-6_16](https://doi.org/10.1007/978-3-030-92300-6_16) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[PDF\]](https://psberge.com/wp-content/uploads/2023/05/Monster-Power.-Rebel-Heart.-Gay-Sword.pdf)</span>
+**PS Berge** (2021). Monster Power. Rebel Heart. Gay Sword. Queer Structures and Narrative Possibility in PbtA Tabletop Roleplaying Games. In A. Mitchell & M. Vosmeer (Eds.), *Interactive Storytelling* (pp. 179–192). Springer International Publishing. [https://doi.org/10.1007/978-3-030-92300-6_16](https://doi.org/10.1007/978-3-030-92300-6_16) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[PDF\]](https://psberge.com/wp-content/uploads/2023/05/Monster-Power.-Rebel-Heart.-Gay-Sword.pdf)</span>
 
 - <span id="printPageButton" style="font-family: Noto Emoji, sans-serif; color: #000000">🏆 </span>Most downloaded paper of the *International Conference on Interactive Digital Storytelling* 2021 Proceedings.
 
 <span id="printPageButton">`2021`</span>
-**PS Berge**. (2021). Rotten and Possessed: Control and Hellblade: Senua’s Sacrifice as Models of Outmersive Game Design. In *Proceedings of the 32nd ACM Conference on Hypertext and Social Media (HT ’21)*. Association for Computing Machinery, New York, NY, USA, 35–44. Presented at the ACM Conference on Hypertext and Social Media. August 30 – September 2, 2021, Virtual Event, Ireland.  [https://doi.org/10.1145/3465336.3475094](https://doi.org/10.1145/3465336.3475094) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[PDF\]](https://psberge.com/wp-content/uploads/2023/05/Rotten-Possessed.pdf)</span>
+**PS Berge** (2021). Rotten and Possessed: Control and Hellblade: Senua’s Sacrifice as Models of Outmersive Game Design. In *Proceedings of the 32nd ACM Conference on Hypertext and Social Media (HT ’21)*. Association for Computing Machinery, New York, NY, USA, 35–44. Presented at the ACM Conference on Hypertext and Social Media. August 30 – September 2, 2021, Virtual Event, Ireland.  [https://doi.org/10.1145/3465336.3475094](https://doi.org/10.1145/3465336.3475094) <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[PDF\]](https://psberge.com/wp-content/uploads/2023/05/Rotten-Possessed.pdf)</span>
 
 </div>
 <div class="printOnly"><br></div>
@@ -861,7 +865,7 @@ CCCC’s Council for Play and Game Studies, active member and panelist.
 
 ### Peer Reviewer, Various Presses, Journals, and Conferences
 
-Canadian Game Studies Association (2025), Minnesota Press (2025), *TOCHI* (2024-2025),  *CHI Play* (2023-2025), *Press Start* (2021-Present), *New Media & Society* (2022-Present), *AoIR* (2022-Present), Queer Studies in Media and Popular Culture* Special Issue (2022), *Transformative Works & Culture* (2023-Present), *FDG* (2024-Present), *ELO* (2024-Present).
+Bloomsbury Press (2026), Canadian Game Studies Association (2025-Present), Minnesota Press (2025), *TOCHI* (2024-2025),  *CHI Play* (2023-Present), *Press Start* (2021-Present), *New Media & Society* (2022-Present), *AoIR* (2022-Present), Queer Studies in Media and Popular Culture* Special Issue (2022), *Transformative Works & Culture* (2023-Present), *FDG* (2024-Present), *ELO* (2024-Present).
 
 ### Panels Organized and Chaired
 
