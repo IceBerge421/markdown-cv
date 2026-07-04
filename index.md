@@ -354,7 +354,7 @@ Most games are available at [gravesnail.itch.io](https://gravesnail.itch.io/).
 
 `2023`
 ***FINAL BROADCAST***<br>7-page PDF. A storytelling game about the sun exploding, played by burning a sheet of paper. [https://gravesnail.itch.io/final-broadcast](https://gravesnail.itch.io/final-broadcast)
-- Submission to the Queerness and Games Jam by QG Con
+- <span id="printPageButton" style="font-family: Noto Emoji, sans-serif; color: #000000">🏆 </span>Most popular submission to the to the 2023 [Queerness and Games Jam by QG Con](https://itch.io/jam/qgjam-2023/entries)
 
 `2023`
 ***the ice: a tragic roleplaying game***<br>18-page PDF. A tragic LARP about surviving an arctic hellscape over the course of seven scenes. [https://gravesnail.itch.io/the-ice](https://gravesnail.itch.io/the-ice)
@@ -404,6 +404,12 @@ __*CODEX SADISTICA: A Heavy-Metal Minigame*__<br>Short sacrilicious parser game 
 
 <div class="item" id="pubs" markdown="1">
 
+`2026`
+**PB Berge** and Adeline K. Piercy*. Invited speaker, "Gender, Power, and Video Game Culture," Learn @ Your Library Series, Strathcona County Library (Sherwood Park). May 2026.
+
+`2026`
+**PB Berge** Featured Speaker, "What We Get Wrong About Videogames: Making Space for Playable Futures." Edmonton, AB. October 2025. Hosted by Friends of the University.
+
 `2025`
 **PB Berge.** Invited speaker for "Pedagogy in Play," featured panel on experimental game pedagogy at the Canadian Game Studies Association, 2025. June 2025. Invited by the CGSA Executive Team. Montreal, Quebéc.
 
@@ -448,7 +454,7 @@ Adeline K. Piercy\* & **PB Berge**. "Min-Maxxing Relaxing: Playtime and Privileg
 Madison Schmalzer and **PB Berge.** “Playing on the Run: Trans Play, Running Through Walls, and the Abolition of Game.” Society for Cinema and Media Studies, 2026. Presented as part of "Games Beyond Empire Abolition and Decolonization in Games" with Marina Fontolan and Ari Gass. Chicago, IL. March 28, 2026.
 
 `2026`
-**PB Berge.** “Surviving the Aslopalypse.” DiHuCon 2026. University of Alberta. March 26, 2026.
+**PB Berge.** “Surviving the Aslopalypse.” DiHuCon 2026, Invited Internal Talk. University of Alberta. March 26, 2026.
 
 `2025`
 **PB Berge.** “Play and Precarity: Anti-Games, Speculative Design, and the Trans Possibilities of the Unplayable.” Queerness in Games , 2025. Presented as part of "Play, Embodiment, and the Axes of Access: An Anti-Panel for Trans Zinesters in Anti-Trans Times" with Teddy Pozo, Hibby Thach, and Geneva Heyward. Montreal, QC. September 27, 2025.
@@ -675,13 +681,15 @@ British Literature I
 
 `2024-Present`
 Adeline K. Piercy, Digital Humanities, MA Candidate
-* Published, "Controlling Catastrophe: Indoor Gameplay to Support Sensory Dysfunction." *Network in Canadian History & Environment*, video essay, 2025.
-* Published, Adeline K. Piercy & PB Berge, "Min-Maxxing Relaxing: Playtime and Privilege in the Post-Pandemic." (Forthcoming in the Proceedings of DiGRA, 2026)
+* Published, "Controlling Catastrophe: Indoor Gameplay to Support Sensory Dysfunction." *Network in Canadian History & Environment*, video essay, 2025
+* Published, Adeline K. Piercy & PB Berge, "Min-Maxxing Relaxing: Playtime and Privilege in the Post-Pandemic," Proceedings of the Digital Games Research Association (DiGRA) 2026
 * Winner, Interactive Fiction Technology Foundation Project Grant (2026)
 * Winner, Myer Horowitz Graduate Student's Association Graduate Scholarship (2025)
 * Winner, GPS Graduate Student Elevation Award (2025)
 * Winner, Women in Technical and Applied Arts Scholarship (2025)
 * Winner, Alberta Graduate Excellence Scholarship (AGES) (2024)
+* Invited Speaker, "Gender, Power, and Video Game Culture," Learn @ Your Library Series, with **PB Berge**, Strathcona County Library (Sherwood Park), 2026.
+* Featured Speaker, *Bookwyrm SpecFest,* MacEwan University (2026)
 * Presented, "Min-Maxxing Relaxing," Canadian Game Studies Association (2025)
 * Presented, "Patriarchy in Pastels and the Girl Gamer Cave," Canadian Game Studies Association (2026)
 * Presented, "Playtime and Privilege in the Post-Pandemic," Digital Games Research Association (2026)
@@ -702,6 +710,8 @@ Abhik Hasnain, Digital Humanities, MA Candidate (Co-Supervised)
 * Presented, "'I Know a Fair Bit': Building an LLM Chatbot to Investigate Historical Brewing Texts," Canadian Society for Digital Humanities (2026)
 * Presented, "Making AI Legible: Visual workflows for Critical Reflexivity and Ethical LLM Use in the Social Sciences and Humanities," Canadian Society for Digital Humanities (2026)
 * Presented, "Bangladesh Makes Indie Games: An Ethnography of Sustaining Game Development in Zero-Support Ecosystems," Canadian Society for Digital Humanities (2026)
+* Research assistant, CRYPT Lab: Physical Computing Specialist
+
 
 `2024-Present`
 Yasmine Abdel Razek, Gender and Social Justice, MA Candidate
@@ -710,6 +720,7 @@ Yasmine Abdel Razek, Gender and Social Justice, MA Candidate
 `2025-Present`
 Navarra Houldin, Gender and Social Justice, MA Candidate
 * Presented, "Accessing the Digital Humanities," DiHuCon (2026)
+* Winner, "Outstanding Graduate Student in Feminist Studies," University of Alberta Department of Women's & Gender Studies (2026)
   
 `2026-Present`
 Jerzy Beaumont, Digital Humanities / Library & Information Science, Dual-MA Candidate (Co-Supervised)
@@ -717,14 +728,12 @@ Jerzy Beaumont, Digital Humanities / Library & Information Science, Dual-MA Cand
 * Research assistant, CRYPT Lab: Lab Manager
 
 `2026-Present`
-Miriam Martin, Digital Humanities, MA Student (Incoming)
-* Presented, "'The problem isn’t p2w… it’s the idiots who support it'”': The toxic politics of predatory monetization in Minecraft prison servers
-
-`2026-Present`
 Nick Czerwonka, Digital Humanities, MA Candidate
-* Presented, 
+* Presented, "'Panic!': Building a Videogame to Understand the Satanic Panic's Fear of Gaming and the Imagination," Canadian Game Studies Association (2026)
 * Presented, "'Panic!': Research-Creation to Explore the Satanic Panic and Its Attacks on RPGs," DiHuCon (2026)
 * Research assistant, CRYPT Lab: "Make the NetWork Project" (Collaboration with Dr. Rob McMahon)
+* Research assistant, CRYPT Lab: "TownSquare Project" (Collaboration with Dr. Jared Wesley, Dr. Feodor Snagovsky, and Mel Wilks)
+
 
 `2026-Present`
 Blaze Bennet, Digital Humanities , MA Candidate
@@ -742,6 +751,9 @@ Chelsea Novak, English and Film Studies, PhD Student (Co-Supervised)
 `2025-2026`
 Miriam Martin, Computer Science, Undergraduate Research Initiatives (URI) Scholar
 * Winner, University Research Initiatives Grant (2025)
+* Presented, "'The problem isn't p2w... it's the idiots who support it:' The Toxic Politics of *Minecraft* Prison Servers," DiHuCon (2026)
+* Presented, "'The problem isn't p2w... it's the idiots who support it:' The Toxic Politics of *Minecraft* Prison Servers," Festival of Undergraduate Research and Creative Activities (FURCA), University of Alberta, 2026
+* Published (forthcoming), "'The problem isn't p2w... it's the idiots who support it:' The Toxic Politics of *Minecraft* Prison Servers," *Press Start Journal*.
 
 ### University of Alberta: Past Graduates -- Supervisor
 `Graduated 2025`
@@ -763,6 +775,9 @@ June Yao, Modern Languages and Cultural Studies, PhD Student
 
 `2026-Present`
 Emilia Hillyer, Theatre Practice, MFA Student
+
+`2026-Present`
+Dana Villareal, Digital Humanities / Library and Information Studies, Dual-MA Student
 
 ### University of Alberta: Past Graduates -- Committee Member
 `Graduated 2025`
@@ -871,7 +886,7 @@ Canadian Game Studies Association (2025), Minnesota Press (2025), *TOCHI* (2024-
 ## Service to the University
 
 `2025-Present`
-Interem Director, University of Alberta Game Development Certificate Program
+Co-Director, University of Alberta Game Development Certificate Program
 
 `2025-Present`
 Graduate Scholarship Committee, University of Alberta
@@ -883,10 +898,16 @@ Curriculum Review Committee, University of Alberta Media & Technology Studies Pr
 Admissions Committee, University of Alberta Digital Humanities MA Program
 
 `2025-Present`
-Accessibility, Community, and Belonging Committee, University of Alberta Women's & Gender Studies Program
+Co-Lead, Belonging, Equity, Accessibility, Diversity, and Inclusion (BEADI) Committee, University of Alberta Women's & Gender Studies Program
 
 `2025-Present`
 JELF Grant Committee, University of Alberta Media & Technology Studies Program
+
+`2026-Present`
+Women's & Gender Studies Graduate Committee, University of Alberta
+
+`2026-Present`
+Director, The STITCH Network (Shaping Technology and Inquiry through Transdisciplinary Critical Humanities), University of Alberta Faculty of Arts
 
 `2024-2025`
 IMPRESS Committee, University of Alberta Media & Technology Studies Program
