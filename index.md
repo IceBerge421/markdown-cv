@@ -164,7 +164,7 @@ Maria Alberto, **PB Berge**, Brandon Blackburn, Adrianna Burton, & Hibby Thach. 
 <div class="item" id="pubs" markdown="1">
 
 <span id="printPageButton">`2026`</span>
-Adeline K. Piercy\* & **PB Berge**. "Min-Maxxing Relaxing: Playtime and Privilege in the Post-Pandemic." *Proceedings of the Digital Games Research Association, 2026*. Preprint available at [https://persephone.blue/bloodless](https://persephone.blue/bloodless).
+Adeline K. Piercy\* & **PB Berge**. "Min-Maxxing Relaxing: Playtime and Privilege in the Post-Pandemic." *Proceedings of the Digital Games Research Association, 2026*. <span id="printPageButton" style="color:rgb(255, 30, 199)">[\[Open Access\]](https://dl.digra.org/index.php/dl/article/view/2856/2840)</span>
 
 <span id="printPageButton">`2025`</span>
 **PB Berge**. (2025). Anti-Games, Fantasy Consoles, and the Rise of Speculative Game Development on Itch.io. In *International Conference on the Foundations of Digital Games (FDG ’25), April 15–18, 2025, Graz, Austria*. ACM, New York,
