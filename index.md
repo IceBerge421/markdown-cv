@@ -46,7 +46,7 @@ Dr. Persephone Blue (PB) Berge is an Assistant Professor of Experimental Game De
 
 ## Contact
 
-<span id="printPageButton">📧 </span>[hello@psberge.com](mailto: hello@psberge.com)
+<span id="printPageButton">📧 </span>[hello@psberge.com](mailto: pb.berge@ualberta.ca)
 
 <span id="printPageButton">🌐 </span>[unplayable.games](https://unplayable.games)
 
@@ -355,6 +355,8 @@ Most games are available at [gravesnail.itch.io](https://gravesnail.itch.io/).
 ***HOW'S NEXT WEEK?***<br>A solo-journaling game built in Ren'Py, InDesign, Python, HTML, CSS, and JavaScript. [https://gravesnail.itch.io/next-week](https://gravesnail.itch.io/next-week)
 - Published in the peer-reviewed *[Trans Game Zine](https://transgameszine.org/)*.
 - Features 15 original videos, >10k lines of code, dozens of original illustrations and animations.
+- Trailer for *HOW'S NEXT WEEK?*: [https://youtu.be/MJIn6xN25Wg?si=DlMAyNOOoE_Pw8YF](https://youtu.be/MJIn6xN25Wg?si=DlMAyNOOoE_Pw8YF)
+- Demo Reel for the *Trans Game Zine*: [https://youtu.be/eY5n1nox96U?si=Wt78zR9jeUmB4RVy](https://youtu.be/eY5n1nox96U?si=Wt78zR9jeUmB4RVy)
 
 `2023`
 ***FINAL BROADCAST***<br>7-page PDF. A storytelling game about the sun exploding, played by burning a sheet of paper. [https://gravesnail.itch.io/final-broadcast](https://gravesnail.itch.io/final-broadcast)
@@ -555,6 +557,9 @@ Rebecca K. Britt, & **PS Berge** (2020). r/persona5 as a community of practice: 
 ### Workshops Led
 
 `2026`
+**PB Berge.** Featured, *Green + Gold Teaching Showcase*, University of Alberta. October, 2026.
+
+`2026`
 **PB Berge.** *Academic Conferencing 101*. Scholarly Professionalization & Radical Knowledge (SPARK) Workshop. February, 2026.
 
 `2024`
@@ -683,7 +688,7 @@ British Literature I
 
 #### Masters Students
 
-`2024-Present`
+`2024-2026`
 Adeline K. Piercy, Digital Humanities, MA Candidate
 * Published, "Controlling Catastrophe: Indoor Gameplay to Support Sensory Dysfunction." *Network in Canadian History & Environment*, video essay, 2025
 * Published, Adeline K. Piercy & PB Berge, "Min-Maxxing Relaxing: Playtime and Privilege in the Post-Pandemic," Proceedings of the Digital Games Research Association (DiGRA) 2026
@@ -694,6 +699,7 @@ Adeline K. Piercy, Digital Humanities, MA Candidate
 * Winner, Alberta Graduate Excellence Scholarship (AGES) (2024)
 * Invited Speaker, "Gender, Power, and Video Game Culture," Learn @ Your Library Series, with **PB Berge**, Strathcona County Library (Sherwood Park), 2026.
 * Featured Speaker, *Bookwyrm SpecFest,* MacEwan University (2026)
+* Presented, "Ether5: Designing Co-Op Interactive Fiction," ACM Hypertext (2026)
 * Presented, "Min-Maxxing Relaxing," Canadian Game Studies Association (2025)
 * Presented, "Patriarchy in Pastels and the Girl Gamer Cave," Canadian Game Studies Association (2026)
 * Presented, "Playtime and Privilege in the Post-Pandemic," Digital Games Research Association (2026)
@@ -710,12 +716,12 @@ Abhik Hasnain, Digital Humanities, MA Candidate (Co-Supervised)
 * Winner, Research Travel Grant (Graduate and Postdoctoral Studies) (2026)
 * Winner, Alberta Graduate Excellence Scholarship (AGES) (2025)
 * Winner, Graduate and Postdoctoral Studies Research Travel Grant (2025)
+* Presented, "Ether5: Designing Co-Op Interactive Fiction," ACM Hypertext (2026)
 * Presented, "Designing Local RAG Systems for DH and ARchival Research," DiHuCon (2026)
 * Presented, "'I Know a Fair Bit': Building an LLM Chatbot to Investigate Historical Brewing Texts," Canadian Society for Digital Humanities (2026)
 * Presented, "Making AI Legible: Visual workflows for Critical Reflexivity and Ethical LLM Use in the Social Sciences and Humanities," Canadian Society for Digital Humanities (2026)
 * Presented, "Bangladesh Makes Indie Games: An Ethnography of Sustaining Game Development in Zero-Support Ecosystems," Canadian Society for Digital Humanities (2026)
 * Research assistant, CRYPT Lab: Physical Computing Specialist
-
 
 `2024-Present`
 Yasmine Abdel Razek, Gender and Social Justice, MA Candidate
@@ -1026,8 +1032,9 @@ __Grey Door Games LLC__<br>
 *Kotaku*. (June, 2022). Interviewed as a subject-matter expert expert for "Online Voice Chat Is Often A Sexist Nightmare (But It Doesn't Have To Be)". [https://kotaku.com/discord-voice-chat-anxiety-harassment-girl-gamers-1849016726](https://kotaku.com/discord-voice-chat-anxiety-harassment-girl-gamers-1849016726)
 
 ### Local Press Coverage
+*Media & Technology Studies News*. "Congratulations to Dr. PB Rivas-Berge for receiving the 2025 Killam Accelerator Research Award." (2026). [https://www.ualberta.ca/en/media-technology-studies/about-us/news/2026/april/congratulations-to-dr-pb-rivas-berge-for-receiving-the-2025-killam-accelerator-research-award.html](https://www.ualberta.ca/en/media-technology-studies/about-us/news/2026/april/congratulations-to-dr-pb-rivas-berge-for-receiving-the-2025-killam-accelerator-research-award.html)
 
-*Media & Technology Studies News*. Showcased in "Trans & Queer Game Design (MST 399) students organize Haptic Play Arcade."
+*Media & Technology Studies News*. Showcased in "Trans & Queer Game Design (MST 399) students organize Haptic Play Arcade." (2024).
 
 *Edmonton Journal.* Quoted as a subject expert regarding social media bots and election interference. (April 2025). [https://edmontonjournal.com/news/local-news/foreign-influence-canada-democratic-elections](https://edmontonjournal.com/news/local-news/foreign-influence-canada-democratic-elections)
 
