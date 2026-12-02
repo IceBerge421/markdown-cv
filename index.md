@@ -630,7 +630,7 @@ Rebecca K. Britt, & **PS Berge** (2020). r/persona5 as a community of practice: 
 
 ## Courses Taught
 
-**University of Alberta (2024-2025)**
+**University of Alberta (2024-Present)**
 
 **Interactive Storytelling for the Digital Humanities**
 
@@ -739,11 +739,15 @@ Jerzy Beaumont, Digital Humanities / Library & Information Science, Dual-MA Cand
 
 `2026-Present`
 Nick Czerwonka, Digital Humanities, MA Candidate
+* Winner, Alberta Graduate Excellence Scholarship (AGES) (2026)
 * Presented, "'Panic!': Building a Videogame to Understand the Satanic Panic's Fear of Gaming and the Imagination," Canadian Game Studies Association (2026)
 * Presented, "'Panic!': Research-Creation to Explore the Satanic Panic and Its Attacks on RPGs," DiHuCon (2026)
 * Research assistant, CRYPT Lab: "Make the NetWork Project" (Collaboration with Dr. Rob McMahon)
 * Research assistant, CRYPT Lab: "TownSquare Project" (Collaboration with Dr. Jared Wesley, Dr. Feodor Snagovsky, and Mel Wilks)
 
+`2026-Present`
+Erika Gauvin, Digital Humanities / Library Information Science, MA/MLIS Candidate
+* Winner, Alberta Graduate Excellence Scholarship (AGES) (2026)
 
 `2026-Present`
 Blaze Bennet, Digital Humanities , MA Candidate
@@ -1011,35 +1015,74 @@ __Grey Door Games LLC__<br>
 
 ### National Press Coverage
 
-*Assigned Media*. Research quoted as a subject expert regarding tabletop gaming fandoms. "Trans People are Wargamers Whether the Fandom Likes it or Not." Author: Adelaide Kung. [https://www.assignedmedia.org/breaking-news/trans-players-wargames-warhammer](https://www.assignedmedia.org/breaking-news/trans-players-wargames-warhammer)
+`2026`
+*CBC News Manitoba.* Interviewed as subject matter expert. "Winnipeggers book their tickets to Vice City with the launch of Grand Theft Auto VI." Author: Mike Arsenault. (November 19, 2026). [https://www.cbc.ca/news/canada/manitoba/video-games-gta-rockstar-winnipeg-9.7426709](https://www.cbc.ca/news/canada/manitoba/video-games-gta-rockstar-winnipeg-9.7426709)
 
+`2026`
+*CBC News*. Interviewed in-studio for national television as subject matter expert. "CBC's Andrew Nichols speaks with University of Alberta prof PB Berge about GTA 6." (November 18, 2026). [https://www.cbc.ca/player/play/video/9.7427165](https://www.cbc.ca/player/play/video/9.7427165)
+* Also featured on the CBC News Instagram story. 
+
+`2026`
+*Jill Bennet Show.* Interviewed for radio as subject matter expert. "Taking a Sick Day to Play GTA." (November 18, 2026.) [https://podcasts.apple.com/us/podcast/taking-a-sick-day-to-play-gta/id1241365830?i=1000802794776](https://podcasts.apple.com/us/podcast/taking-a-sick-day-to-play-gta/id1241365830?i=1000802794776)
+
+`2026`
+*Shaye Ganam Show.* Interviewed for radio as subject matter expert. "Sick leaves, absences expected on Grand Theft Auto VI release day." (November 18, 2026.) [https:/curious.ca/podcast/942/shaye-ganum/](https://open.spotify.com/episode/01y8wzsnIYFoCrB5YWqfSI?si=efdf13f38ae5482f)
+
+`2026`
+*CTV News.* Interviewed for television as subject matter expert. "How many people will skip work, school to play ‘GTA 6’ on launch?" Author: Steven Dyer. (November 18, 2026). [https://www.ctvnews.ca/edmonton/article/how-many-people-will-skip-work-school-to-play-gta-6-on-launch/](https://www.ctvnews.ca/edmonton/article/how-many-people-will-skip-work-school-to-play-gta-6-on-launch/)
+
+`2026`
+*Benefits Canada.* Interviewed as subject matter expert. *"Employers anticipating sick leaves, absences on Grand Theft Auto VI release day." Author: Fakiha Baig. (November 18, 2026). [https://www.benefitscanada.com/benefits/absence-management/employers-anticipating-sick-leaves-absences-on-grand-theft-auto-vi-release-day/](https://www.benefitscanada.com/benefits/absence-management/employers-anticipating-sick-leaves-absences-on-grand-theft-auto-vi-release-day/)
+
+`2026`
+*The Toronto Sun*. Interviewed as subject matter expert. "Bosses expect major absences on Grand Theft Auto VI release day." Author: Brian Towie. (November 16, 2026). [https://torontosun.com/news/bosses-expect-major-absences-on-grand-theft-auto-vi-release-day](https://torontosun.com/news/bosses-expect-major-absences-on-grand-theft-auto-vi-release-day)
+
+`2026`
+*The Canadian Press*. Interviewed as subject matter expert. "GTA fever: Sick leaves, absences expected on 'Grand Theft Auto VI' release day." Author: Fakiha Baig. (November 16, 2026). [https://www.thecanadianpressnews.ca/business/gta-fever-sick-leaves-absences-expected-on-grand-theft-auto-vi-release-day/article_268dd861-56d0-5d2f-8b54-06ccbeded75b.html](https://www.thecanadianpressnews.ca/business/gta-fever-sick-leaves-absences-expected-on-grand-theft-auto-vi-release-day/article_268dd861-56d0-5d2f-8b54-06ccbeded75b.html)
+* Article translated and republished in [*CBC News*](https://www.thecanadianpressnews.ca/business/gta-fever-sick-leaves-absences-expected-on-grand-theft-auto-vi-release-day/article_268dd861-56d0-5d2f-8b54-06ccbeded75b.html), [*CTV News*](https://www.ctvnews.ca/entertainment/article/gta-fever-sick-leaves-absences-expected-on-grand-theft-auto-vi-release-day/), [AM 800 CKLW](https://www.cbc.ca/news/canada/manitoba/video-games-gta-rockstar-winnipeg-9.7426709), [*Winnipeg Free Press*](https://www.winnipegfreepress.com/arts-and-life/2026/11/16/gta-fever-sick-leaves-absences-expected-on-grand-theft-auto-vi-release-day), *[Oakville News](https://www.oakvillenews.org/local-news/gta-fever-sick-leaves-absences-expected-on-grand-theft-auto-vi-release-day-13035166)*, *[The Toronto Star](https://www.thestar.com/business/gta-fever-sick-leaves-absences-expected-on-grand-theft-auto-vi-release-day/article_7c7f4d04-8106-584f-b5fd-d351360e2d1c.html)*, *[This Is Edmonton](https://muckrack.com/link/YxO1vR/gta-fever-expected-to-cause-sick-leaves-absences-as-gamers-gear-up-for-launch-day)*, *[Le Devoir](https://www.ledevoir.com/culture/ecrans/1025285/sortie-gta-vi-risque-provoquer-vague-conges-maladie-absences)*, *[CityNews Toronto](https://toronto.citynews.ca/2026/11/16/gta-fever-sick-leaves-absences-expected-on-grand-theft-auto-vi-release-day/)*, [*Noovoo Info*](https://www.noovo.info/nouvelles/societe/article/la-sortie-du-jeu-gta-vi-risque-de-provoquer-une-vague-de-conges-maladie-et-dabsences/), and *[Rocky Mountain Outlook](https://www.rmoutlook.com/national-business/gta-fever-sick-leaves-absences-expected-on-grand-theft-auto-vi-release-day-13020507)*.
+
+`2026`
+*Assigned Media*. Research quoted as a subject expert regarding tabletop gaming fandoms. "Trans People are Wargamers Whether the Fandom Likes it or Not." Author: Adelaide Kung. (January 2026)[https://www.assignedmedia.org/breaking-news/trans-players-wargames-warhammer](https://www.assignedmedia.org/breaking-news/trans-players-wargames-warhammer)
+
+`2025`
 *CBC Kids News*. Interviewed and quoted as subject witness for video and text article aimed at teenage audience titled "What is a viewbot and why is Twitch cracking down on them?" Author: Angelica Cooper. Correspondent: Matthew Hines. (August 2025). [https://www.cbc.ca/kidsnews/post/watch-what-is-a-viewbot-and-why-is-twitch-cracking-down-on-them](https://www.cbc.ca/kidsnews/post/watch-what-is-a-viewbot-and-why-is-twitch-cracking-down-on-them)
 
+`2025`
 *The Conversation.* Published research cited extensively in "Lady Gaga bomb plot: Thwarted plan lifts veil on the gamification of hate and gendered nature of online radicalization." (May 2025). [https://theconversation.com/lady-gaga-bomb-plot-thwarted-plan-lifts-veil-on-the-gamification-of-hate-and-gendered-nature-of-online-radicalization-256199](https://theconversation.com/lady-gaga-bomb-plot-thwarted-plan-lifts-veil-on-the-gamification-of-hate-and-gendered-nature-of-online-radicalization-256199)
 * Article translated and republished in *Yahoo News* and ten other publications.
 
+`2024`
 *Rascal News.* Featured as a subject expert regarding the use tabletop roleplaying games in the classroom. (November 2024). [https://www.rascal.news/play-as-learning-ttrpgs-in-the-classroom/](https://www.rascal.news/play-as-learning-ttrpgs-in-the-classroom/)
 
+`2024`
 *The Globe & Mail.* Interviewed as subject-matter expert regarding anti-trans extremism, political violence, and sports bills. (November 2024). [https://www.theglobeandmail.com/canada/alberta/article-alberta-tables-legislation-regulating-pronouns-in-school-gender-in/](https://www.theglobeandmail.com/canada/alberta/article-alberta-tables-legislation-regulating-pronouns-in-school-gender-in/)
 
+`2024`
 *The Associated Press.* Interviewed as subject-matter expert by journalist regarding Discord and social media and radicalization among youths for forthcoming article. (January 2024).
 
+`2023`
 *PBS Frontline* and *The Washington Post.* Interviewed as subject-matter expert by journalists and documentarians regarding Discord, extremism, gaming culture, and platform dynamics for a series of articles and a documentary. (July - December, 2023). [https://www.washingtonpost.com/discord-leaks/](https://www.washingtonpost.com/discord-leaks/). In particular:
 
 - Interviewed for and quoted at length in "‘Problematic pockets’: How Discord became a home for extremists," *The Washington Post*, December 12, 2023. [https://www.washingtonpost.com/national-security/2023/12/12/discord-app-extremism/](https://www.washingtonpost.com/national-security/2023/12/12/discord-app-extremism/).
 - Interviewed for and credited in *The Discord Leaks* Documentary, PBS Frontline. Aired December 12, 2023. [https://www.pbs.org/wgbh/frontline/documentary/the-discord-leaks/](https://www.pbs.org/wgbh/frontline/documentary/the-discord-leaks/).
 
+`2022`
 *Kotaku*. (June, 2022). Interviewed as a subject-matter expert expert for "Online Voice Chat Is Often A Sexist Nightmare (But It Doesn't Have To Be)". [https://kotaku.com/discord-voice-chat-anxiety-harassment-girl-gamers-1849016726](https://kotaku.com/discord-voice-chat-anxiety-harassment-girl-gamers-1849016726)
 
 ### Local Press Coverage
+`2026`
 *Media & Technology Studies News*. "Congratulations to Dr. PB Rivas-Berge for receiving the 2025 Killam Accelerator Research Award." (2026). [https://www.ualberta.ca/en/media-technology-studies/about-us/news/2026/april/congratulations-to-dr-pb-rivas-berge-for-receiving-the-2025-killam-accelerator-research-award.html](https://www.ualberta.ca/en/media-technology-studies/about-us/news/2026/april/congratulations-to-dr-pb-rivas-berge-for-receiving-the-2025-killam-accelerator-research-award.html)
 
+`2024`
 *Media & Technology Studies News*. Showcased in "Trans & Queer Game Design (MST 399) students organize Haptic Play Arcade." (2024).
 
+`2025`
 *Edmonton Journal.* Quoted as a subject expert regarding social media bots and election interference. (April 2025). [https://edmontonjournal.com/news/local-news/foreign-influence-canada-democratic-elections](https://edmontonjournal.com/news/local-news/foreign-influence-canada-democratic-elections)
 
+`2022`
 Nicholson School of Media. (September, 2022). Featured in spotlight article "UCF student designs video games to combat lack of queer representation". [http://www.nicholsonstudentmedia.com/life/ucf-student-designs-video-games-to-combat-lack-of-queer-representation/article_ba337dfe-361b-11ed-b263-87e91d6770af.html](http://www.nicholsonstudentmedia.com/life/ucf-student-designs-video-games-to-combat-lack-of-queer-representation/article_ba337dfe-361b-11ed-b263-87e91d6770af.html)
 
+`2021`
 UCF College of Arts & Humanities. (June, 2021). Featured in spotlight video "Research Spotlight: PS Berge, Texts & Technology Ph.D. Program". [https://www.youtu.be/watch?v=73M4qz9998E](https://www.youtube.com/watch?v=73M4qz9998E).
 
 </div>
