@@ -843,7 +843,10 @@ Discord Community Officer, The [Content Creator Studies Network (CCSN)](https://
 `2025-Present`
 Topics Editor, *[Reviews in Digital Humanities](https://reviewsindh.pubpub.org/)*, Ongoing special issue series, 2025
 
-`2025-Present`
+`2026-Present`
+Editorial Review Board Member, *Loading: the Journal of the Canadian Game Studies Association*
+
+`2025`
 Grant Adjudication Committee Member, Interactive Fiction Technology Foundation, 2025
 
 `2024-2025`
