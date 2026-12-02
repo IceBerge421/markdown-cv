@@ -924,6 +924,9 @@ JELF Grant Committee, University of Alberta Media & Technology Studies Program
 Women's & Gender Studies Graduate Committee, University of Alberta
 
 `2026-Present`
+Committee Member, PhD Proposal Committee, University of Alberta Game Media & Technology Studies Program
+
+`2026-Present`
 Director, The STITCH Network (Shaping Technology and Inquiry through Transdisciplinary Critical Humanities), University of Alberta Faculty of Arts
 
 `2024-2025`
